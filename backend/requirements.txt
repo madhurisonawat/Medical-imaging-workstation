@@ -1,0 +1,32 @@
+# FastAPI server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# WebSocket support (included with uvicorn standard)
+websockets==14.1
+
+# LlamaIndex core
+llama-index==0.12.10
+
+# LlamaIndex Ollama embedding integration
+llama-index-embeddings-ollama==0.5.0
+
+# HuggingFace dataset loader
+datasets==3.2.0
+
+# Ollama Python async client
+ollama==0.4.7
+
+# Environment variables
+python-dotenv==1.0.1
+
+# HTTP async requests
+httpx==0.28.1
+
+# Data processing dependencies
+numpy==2.2.1
+pandas==2.2.3
+
+# Optional: better tokenizer support for HF datasets
+transformers==4.48.0
+sentencepiece==0.2.0

@@ -1,0 +1,44 @@
+================================================================================
+CLINICAL PRACTICE GUIDELINE: ACUTE ABDOMINAL DISORDERS & DIAGNOSTIC PATHWAYS
+Document ID: CPG-2026-NEXUS-04
+Classification: Internal Medical Reference Only
+================================================================================
+
+1.0 MANAGEMENT OF ACUTE LOWER ABDOMINAL PAIN
+--------------------------------------------------------------------------------
+Patients presenting with a primary complaint of sudden, severe, or acute lower abdominal pain must undergo an immediate structured physical assessment to rule out surgical emergencies. 
+
+1.1 DIFFERENTIAL DIAGNOSIS RADAR
+Depending on the localized quadrant, clinicians must immediately prioritize the following pathogenetic evaluations:
+- Right Lower Quadrant (RLQ): Acute Appendicitis, Cecal Volvulus, Crohn's Disease flare, Mesenteric Adenitis.
+- Left Lower Quadrant (LLQ): Acute Diverticulitis, Volvulus, Ischemic Colitis.
+- Pelvic / Pelvic-Floor: Ectopic Pregnancy, Ovarian Torsion, Pelvic Inflammatory Disease (PID).
+
+1.2 MANDATORY CLINICAL CHECKUPS AND PHYSICAL MANEUVERS
+When a patient indicates localized tenderness or intense pain specifically in the Right Lower Quadrant (RLQ), the following physical diagnostic examinations must be executed sequentially:
+
+* MCBURNEY'S POINT TENDERNESS CHECK
+  - Protocol: Locate the anatomical McBurney's point, situated precisely two-thirds of the distance from the umbilicus (belly button) to the anterior superior iliac spine (the prominent front hip bone). 
+  - Execution: Apply deep, direct digital pressure to this focal point. 
+  - Clinical Significance: Sharp localized pain elicited during deep compression indicates deep-seated parietal peritoneal inflammation, suggesting a 90% probability of acute appendicitis.
+
+* REBOUND TENDERNESS (BLUMBERG'S SIGN)
+  - Protocol: Press firmly and deeply into the abdominal wall in an area away from the primary pain center, then abruptly release the compressing fingers.
+  - Clinical Significance: If the patient experiences a sudden shock of severe, sharp pain upon the *release* of pressure rather than the application of it, the test is positive. This confirms widespread or localized peritonitis.
+
+* ROVSING'S SIGN (CROSS-BARRED COMPRESSION)
+  - Protocol: Apply deep, steady pressure to the Left Lower Quadrant (LLQ) of the abdomen.
+  - Clinical Significance: If this compression on the left side causes the patient to experience acute, localized pain on the *opposite* side (the Right Lower Quadrant), Rovsing's sign is positive. This indicates that the displaced gas or peritoneal stretch is aggravating the inflamed appendix.
+
+* THE PSOAS SIGN (HYPEREXTENSION COMPRESSION)
+  - Protocol: Place the patient on their left side. Slowly extend the patient's right thigh backward at the hip joint, creating a passive stretch on the underlying psoas muscle group.
+  - Clinical Significance: An immediate spike in abdominal pain suggests that an inflamed retrocecal appendix is resting directly against the psoas muscle muscle bed.
+
+1.3 BASELINE LABORATORY AND METRIC INDICATORS
+Before clearing a patient for discharge or outpatient recovery, ensure the following critical metrics are evaluated:
+- White Blood Cell (WBC) Count: Levels exceeding 10,500 cells/mcL combined with a "left shift" (neutrophilia) heavily correlate with active bacterial infection.
+- Core Body Temperature: Febrile states above 38°C (100.4°F) point toward systemic inflammatory response syndromes.
+
+================================================================================
+END OF REFERENCE TEXT - SECURE INTRA-NET CONTEXT NODE
+================================================================================
