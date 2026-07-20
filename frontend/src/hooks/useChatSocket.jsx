@@ -2,7 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const SOCKET_URL = "ws://localhost:8000/ws/chat";
+const isProd = import.meta["env"]?.PROD;
+const SOCKET_URL = isProd
+  ? "wss://medical-imaging-workstation-production.up.railway.app/ws/chat"
+  : "ws://localhost:8000/ws/chat";
 
 const useChatSocket = ({ activeSessionId, setSessions }) => {
   const socketRef = useRef(null);
