@@ -36,3 +36,5 @@ The architecture utilizes a strict decoupling of layers to achieve high performa
 ---
 
 ### demo link
+medical-imagining-workstation.netlify.app
+<img width="1672" height="836" alt="image" src="https://github.com/user-attachments/assets/601d264d-f6bf-4bc5-85e6-ab0c46cad05d" />
