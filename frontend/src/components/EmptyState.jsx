@@ -12,8 +12,8 @@ const EmptyState = () => {
       <p style={emptyIconStyle}>🩺</p>
 
       <p style={emptyTextStyle}>
-        Describe clinical symptoms. LlamaIndex will automatically extract
-        references from the Hugging Face dataset to evaluate required checkups.
+        Describe clinical symptoms. Medical Assitant bot will help you to
+        evaluate required checkups.
       </p>
     </div>
   );
